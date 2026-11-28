@@ -1,0 +1,540 @@
+{
+  "name": "Xiaoqi Zhang",
+  "role": "Assistant Professor",
+  "institution": "Henan Polytechnic University",
+  "school": "School of Finance and Economics",
+  "location": "Jiaozuo, China",
+  "email": "xiaoqizh@hpu.edu.cn",
+  "github": "https://github.com/xiaoqizh229-hash",
+  "faculty_url": "https://cjxy.hpu.edu.cn/info/1275/1480.htm",
+  "site_url": "https://xiaoqizh229-hash.github.io/",
+  "introduction": "I study how networks and interactions among economic agents shape production systems, financial markets, and economic institutions. My work brings together mathematical modeling, computational economics, and data-driven methods.",
+  "biography": "My research has been supported by five grants as Principal Investigator, including awards from NSFC and the Ministry of Education. I have published more than 30 papers in leading Chinese and international journals.",
+  "collaboration": "I have also participated in major projects funded by the National Social Science Fund of China and in the National Key R&D Program administered by the Ministry of Science and Technology.",
+  "research": [
+    {
+      "number": "01",
+      "title": "Production networks & resilience",
+      "text": "How industrial linkages transmit shocks, and how network structure and coordination shape supply-chain resilience.",
+      "tags": [
+        "Production networks",
+        "Industrial policy",
+        "Supply-chain resilience"
+      ]
+    },
+    {
+      "number": "02",
+      "title": "Financial systems & markets",
+      "text": "How heterogeneous agents, market interactions, and financial networks influence asset prices, portfolios, and systemic risk.",
+      "tags": [
+        "Asset pricing",
+        "Portfolio choice",
+        "Systemic risk"
+      ]
+    },
+    {
+      "number": "03",
+      "title": "Computation, data & AI",
+      "text": "Mathematical and agent-based models, interpretable network reconstruction, and AI-assisted tools for economic research and teaching.",
+      "tags": [
+        "Complex systems",
+        "Data analytics",
+        "AI applications"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "repo": "erc-strategy",
+      "title": "ERC / Cross-ERC Investment System",
+      "category": "finance",
+      "kind": "Quantitative finance",
+      "icon": "portfolio",
+      "description": "An investment research workflow connecting portfolio allocation, strategy signals, paper-trading execution, and automated performance reporting.",
+      "features": [
+        "ERC and Cross-ERC portfolio research",
+        "TqSdk-based paper trading and NAV tracking",
+        "Automated daily and weekly reports"
+      ],
+      "tags": [
+        "Python",
+        "Portfolio allocation",
+        "Paper trading"
+      ],
+      "url": "https://github.com/xiaoqizh229-hash/erc-strategy",
+      "private": true
+    },
+    {
+      "repo": "coherent-manuscript-writing-skill",
+      "title": "Coherent Manuscript Writing",
+      "category": "ai",
+      "kind": "AI-assisted research",
+      "icon": "writing",
+      "description": "A Codex skill for developing research manuscripts as coherent whole-paper arguments, from an initial structure to revision and journal review.",
+      "features": [
+        "Claim-evidence and terminology consistency",
+        "Whole-paper structure and transition audits",
+        "Reviewer-comment adjudication and revision workflows"
+      ],
+      "tags": [
+        "Codex skill",
+        "Academic writing",
+        "Research workflows"
+      ],
+      "url": "https://github.com/xiaoqizh229-hash/coherent-manuscript-writing-skill",
+      "private": true
+    },
+    {
+      "repo": "systemic-risk-scoring",
+      "title": "Systemic Risk Scoring",
+      "category": "finance",
+      "kind": "Financial risk research",
+      "icon": "risk",
+      "description": "A portfolio-aware research application combining market dynamics, news hypergraphs, and covariance-network changes into interpretable risk assessments.",
+      "features": [
+        "Market, news, and network risk components",
+        "Portfolio-aware projections and data-quality diagnostics",
+        "Local Streamlit interface and structured reports"
+      ],
+      "tags": [
+        "Python",
+        "Streamlit",
+        "Network science"
+      ],
+      "url": "https://github.com/xiaoqizh229-hash/systemic-risk-scoring",
+      "private": true
+    },
+    {
+      "repo": "project-supply-chain",
+      "title": "Project Supply-Chain Simulation",
+      "category": "networks",
+      "kind": "Agent-based modeling",
+      "icon": "network",
+      "description": "An agent-based simulation environment for project supply networks, with experiments on coordination, disruptions, and schedule-cash-flow interactions.",
+      "features": [
+        "Project-oriented supply-network models",
+        "Governance and network-structure comparisons",
+        "Reinforcement-learning experiments"
+      ],
+      "tags": [
+        "Agent-based models",
+        "Supply chains",
+        "Reinforcement learning"
+      ],
+      "url": "https://github.com/xiaoqizh229-hash/project-supply-chain",
+      "private": true
+    },
+    {
+      "repo": "series3",
+      "title": "Production Networks & Cluster Resilience",
+      "category": "networks",
+      "kind": "Computational economics",
+      "icon": "clusters",
+      "description": "A research pipeline for production-network decomposition, industrial-cluster identification, and resilience analysis using input-output data.",
+      "features": [
+        "Leontief and CES shock-model calculations",
+        "Automatic industrial-cluster identification",
+        "Cluster-level metrics and cross-year comparisons"
+      ],
+      "tags": [
+        "Input-output analysis",
+        "Industrial clusters",
+        "Resilience"
+      ],
+      "url": "https://github.com/xiaoqizh229-hash/series3",
+      "private": true
+    },
+    {
+      "repo": "eve-agent-evolution",
+      "title": "Windows-Native Agent Evolution",
+      "category": "ai",
+      "kind": "Research tooling",
+      "icon": "agents",
+      "description": "An adaptation of the EvE framework with a Windows-native agent-only engine, custom evaluators, and repeated finalist evaluation.",
+      "features": [
+        "Task-specific evaluation and natural-language rubrics",
+        "Native Windows execution without Bash or tmux",
+        "Multi-round reevaluation of finalist outputs"
+      ],
+      "tags": [
+        "Python",
+        "Agent evaluation",
+        "Windows"
+      ],
+      "credit": "Adapted from the open-source EvE framework.",
+      "credit_url": "https://github.com/scaling-group/eve",
+      "url": "https://github.com/xiaoqizh229-hash/eve-agent-evolution",
+      "private": true
+    }
+  ],
+  "publications": [
+    {
+      "authors": "Xiang, Yingfan; Wang, Haiyan; Hu, Xiaoqian; Zhang, Xiaoqi*",
+      "title": "Agent-Based Resilience Assessment of Schedule-Constrained Supply Networks under Logistics-Cash-Value Coupling",
+      "journal": "International Journal of Production Research",
+      "detail": "Accepted for publication, November 2026.",
+      "doi": "",
+      "year": "2026",
+      "accepted": true,
+      "ratings": [
+        "ABDC A",
+        "ABS 3",
+        "CAS Q2",
+        "JCR Q1"
+      ],
+      "url": ""
+    },
+    {
+      "authors": "Ji, Zheng; Hua, Sheng; Fu, Jie; Zhang, Xiaoqi",
+      "title": "From an Approval-Based to a Registration-Based IPO System: Supply Shocks, Pricing Distortions, and Gradual Reform Strategies",
+      "journal": "管理世界",
+      "detail": "No. 8, 223-244. (In Chinese.)",
+      "doi": "",
+      "year": "2026",
+      "accepted": false,
+      "ratings": [
+        "中文顶刊"
+      ],
+      "url": ""
+    },
+    {
+      "authors": "Zheng, Yanqiao; Sun, Yanjun; Zhang, Xiaoqi*",
+      "title": "Cluster-conditioned decomposition of Leontief shock responses and the routing importance of industrial clusters",
+      "journal": "International Review of Economics and Finance",
+      "detail": "110, 105578.",
+      "doi": "10.1016/j.iref.2026.105578",
+      "year": "2026",
+      "accepted": false,
+      "ratings": [
+        "ABDC A",
+        "CAS Q2",
+        "JCR Q1"
+      ],
+      "url": "https://doi.org/10.1016/j.iref.2026.105578"
+    },
+    {
+      "authors": "Zhang, Xiaoqi; Feng, Xu; Dai, Qiwen; Lu, Mingtao; Lu, Jiankun",
+      "title": "Structural-functional Differences and Optimization Paths of Future Industries at the Provincial Level from the Perspective of Local Production Network Reconstruction",
+      "journal": "经济地理",
+      "detail": "46(9), 146-157. (In Chinese.)",
+      "doi": "10.15957/j.cnki.jjdl.2026.09.013",
+      "year": "2026",
+      "accepted": false,
+      "ratings": [
+        "中文权威"
+      ],
+      "url": "https://www.jjdl.com.cn/CN/10.15957/j.cnki.jjdl.2026.09.013"
+    },
+    {
+      "authors": "Zhang, Xiaoqi*; Hua, Sheng",
+      "title": "Emergence of natural property rights in a population with rationally evolved connection structure",
+      "journal": "Journal of Evolutionary Economics",
+      "detail": "36, Article 45.",
+      "doi": "10.1007/s00191-026-00963-8",
+      "year": "2026",
+      "accepted": false,
+      "ratings": [
+        "ABDC A",
+        "JCR Q2"
+      ],
+      "url": "https://doi.org/10.1007/s00191-026-00963-8"
+    },
+    {
+      "authors": "Zhang, Yongheng; Xing, Mengkai; Zhang, Xiaoqi*",
+      "title": "Spatial correlation network and driving factors of inter-provincial financial risk in China",
+      "journal": "Humanities and Social Sciences Communications",
+      "detail": "13, Article 122.",
+      "doi": "10.1057/s41599-025-06430-2",
+      "year": "2026",
+      "accepted": false,
+      "ratings": [
+        "CAS Q2",
+        "JCR Q1"
+      ],
+      "url": "https://doi.org/10.1057/s41599-025-06430-2"
+    },
+    {
+      "authors": "Zhang, Xiaoqi; Du, Peilin; Zheng, Yanqiao; Zhang, Zexuan; Yao, Jiayi",
+      "title": "Knowledge-based multiplex network reconstruction and influential substructure identification of stock time series: An application to the Chinese A-share market",
+      "journal": "Finance Research Letters",
+      "detail": "75, 106821.",
+      "doi": "10.1016/j.frl.2025.106821",
+      "year": "2025",
+      "accepted": false,
+      "ratings": [
+        "ABDC A",
+        "CAS Q2",
+        "JCR Q1"
+      ],
+      "url": "https://doi.org/10.1016/j.frl.2025.106821"
+    },
+    {
+      "authors": "Fu, Jie; Zhang, Xiaoqi*; Zhou, Wenyuan; Lyu, Yang",
+      "title": "A continuous heterogeneous agent model for multi-asset pricing and portfolio construction under market matching friction",
+      "journal": "International Review of Economics and Finance",
+      "detail": "89, 267-283.",
+      "doi": "10.1016/j.iref.2023.07.049",
+      "year": "2024",
+      "accepted": false,
+      "ratings": [
+        "ABDC A",
+        "CAS Q2",
+        "JCR Q1"
+      ],
+      "url": "https://doi.org/10.1016/j.iref.2023.07.049"
+    },
+    {
+      "authors": "Zhang, Xiaoqi; Fu, Jie; Hua, Sheng; Liang, Han; Zhang, Zi-Ke",
+      "title": "Complexity of Government response to COVID-19 pandemic: a perspective of coupled dynamics on information heterogeneity and epidemic outbreak",
+      "journal": "Nonlinear Dynamics",
+      "detail": "111, 22055-22074.",
+      "doi": "10.1007/s11071-023-08427-5",
+      "year": "2023",
+      "accepted": false,
+      "ratings": [
+        "CAS Q2",
+        "JCR Q1"
+      ],
+      "url": "https://doi.org/10.1007/s11071-023-08427-5"
+    },
+    {
+      "authors": "Zhao, Zhijun; Liu, Meixin; Zhang, Xiaoqi",
+      "title": "On a Continuous Heterogeneous Agent Model for Multi-asset Pricing and Portfolio Construction",
+      "journal": "经济学动态",
+      "detail": "No. 4, 59-78. (In Chinese.)",
+      "doi": "",
+      "year": "2023",
+      "accepted": false,
+      "ratings": [
+        "中文权威"
+      ],
+      "url": ""
+    },
+    {
+      "authors": "Zhao, Zhijun; Zhang, Xiaoqi*",
+      "title": "A continuous heterogeneous-agent model for the co-evolution of asset price and wealth distribution in financial market",
+      "journal": "Chaos, Solitons & Fractals",
+      "detail": "155, 111543.",
+      "doi": "10.1016/j.chaos.2021.111543",
+      "year": "2022",
+      "accepted": false,
+      "ratings": [
+        "CAS Q1",
+        "JCR Q1"
+      ],
+      "url": "https://doi.org/10.1016/j.chaos.2021.111543"
+    },
+    {
+      "authors": "Zheng, Yanqiao; Zhang, Xiaoqi; Zhu, Yu",
+      "title": "Overeducation, major mismatch, and return to higher education tiers: Evidence from novel data source of a major online recruitment platform in China",
+      "journal": "China Economic Review",
+      "detail": "66, 101584.",
+      "doi": "10.1016/j.chieco.2021.101584",
+      "year": "2021",
+      "accepted": false,
+      "ratings": [
+        "ABDC A",
+        "CAS Q2",
+        "JCR Q1"
+      ],
+      "url": "https://doi.org/10.1016/j.chieco.2021.101584"
+    },
+    {
+      "authors": "Zhang, Xiaoqi; Zhang, Zi-Ke; Wang, Wenbo; Hou, Donglin; Xu, Jiajing; Ye, Xinyue; Li, Shengwen",
+      "title": "Multiplex network reconstruction for the coupled spatial diffusion of infodemic and pandemic of COVID-19",
+      "journal": "International Journal of Digital Earth",
+      "detail": "14(4), 401-423.",
+      "doi": "10.1080/17538947.2021.1888326",
+      "year": "2021",
+      "accepted": false,
+      "ratings": [
+        "CAS Q2",
+        "JCR Q1"
+      ],
+      "url": "https://doi.org/10.1080/17538947.2021.1888326"
+    },
+    {
+      "authors": "Zhang, Xiaoqi; Ji, Zheng; Zheng, Yanqiao; Ye, Xinyue; Li, Dong",
+      "title": "Evaluating the effect of city lock-down on controlling COVID-19 propagation through deep learning and network science models",
+      "journal": "Cities",
+      "detail": "107, 102869.",
+      "doi": "10.1016/j.cities.2020.102869",
+      "year": "2020",
+      "accepted": false,
+      "ratings": [
+        "CAS Q1",
+        "JCR Q1"
+      ],
+      "url": "https://doi.org/10.1016/j.cities.2020.102869"
+    }
+  ],
+  "appointments": [
+    [
+      "2024-present",
+      "Assistant Professor",
+      "School of Finance and Economics, Henan Polytechnic University, Jiaozuo, China"
+    ],
+    [
+      "2025-present",
+      "Senior Research Fellow",
+      "National Institution for Finance and Development, Chinese Academy of Social Sciences, China"
+    ],
+    [
+      "Oct 2024-present",
+      "Research Fellow (Special Appointment)",
+      "Laboratory of Computation and Analytics of Complex Management Systems, Tianjin University, Tianjin, China"
+    ],
+    [
+      "2020-2023",
+      "Postdoctoral Researcher / Assistant Research Fellow",
+      "Institute of Economics, Chinese Academy of Social Sciences, Beijing, China"
+    ],
+    [
+      "2019-2025",
+      "Associate Research Fellow",
+      "National School of Development and Policy, Southeast University, Nanjing, China"
+    ],
+    [
+      "2017-2020",
+      "Assistant Professor",
+      "School of Finance, Zhejiang University of Finance and Economics, Hangzhou, China"
+    ],
+    [
+      "2015-2016",
+      "Quantitative Risk Modeler, CCAR Team",
+      "M&T Bank, Buffalo, New York, USA"
+    ],
+    [
+      "Summer 2015",
+      "Instructor",
+      "Department of Mathematics, University at Buffalo, SUNY, USA"
+    ]
+  ],
+  "grants": [
+    [
+      "2025-2028",
+      "Multilayer Local Network Reconstruction and Functional Identification in Production Networks Based on Prior Industrial Clusters",
+      "Henan Provincial Department of Education, Major Project in Philosophy and Social Sciences for Higher Education Institutions.",
+      "Grant 2026-JCZD-01 | RMB 80,000 | Principal Investigator"
+    ],
+    [
+      "2025-2027",
+      "Domain-Knowledge-Based Complex Network Reconstruction and Interpretable Knowledge Discovery in Economic and Social Systems",
+      "Henan Provincial Department of Education, General Project in Humanities and Social Sciences.",
+      "Grant 2026-ZZJH-113 | RMB 20,000 | Principal Investigator"
+    ],
+    [
+      "2022-2024",
+      "Economic Negative Externalities and Prevention and Control Mechanisms for Emerging Epidemic Crises: Modeling with Coupled Multilayer Networks",
+      "National Natural Science Foundation of China (NSFC), Young Scientists Fund.",
+      "Grant 72101268 | RMB 300,000 | Principal Investigator | Completed"
+    ],
+    [
+      "2021-2023",
+      "Response Mechanisms for Emerging Epidemic Crises Based on Multilayer Complex Networks",
+      "China Postdoctoral Science Foundation, 70th General Program, Second-Class Award.",
+      "Grant 2021M703569 | Principal Investigator | Completed"
+    ],
+    [
+      "2020-2022",
+      "Urban Structural Evolution, Spatial Mismatch, and Solutions in New Town Development",
+      "Ministry of Education of China, Humanities and Social Sciences Research, Youth Fund Project.",
+      "Grant 20YJC790176 | RMB 80,000 | Principal Investigator | Completed"
+    ]
+  ],
+  "education": [
+    [
+      "2013–2017",
+      "Ph.D. in Mathematics",
+      "University at Buffalo, State University of New York, USA"
+    ],
+    [
+      "2011–2013",
+      "Master’s Degree in Economics",
+      "University at Buffalo, State University of New York, USA"
+    ],
+    [
+      "2007–2011",
+      "Bachelor’s Degree in Finance",
+      "Capital University of Economics and Business, Beijing, China"
+    ]
+  ],
+  "books": [
+    [
+      "2024",
+      "Complex Networks and Nonlinear Dynamics in Economic and Social Systems",
+      "Sole-authored research monograph. Social Sciences Academic Press (China)."
+    ],
+    [
+      "2023",
+      "Independent Directors and Corporate Governance",
+      "Contributed Chapters 1 and 3. Edited by Sheng Hua. Oriental Publishing Center."
+    ],
+    [
+      "2022",
+      "Blue Book of Macroeconomy: Annual Report on Economic Growth of China (2021–2022)",
+      "Contributed a chapter on information infrastructure investment and carbon-emission reduction. Social Sciences Academic Press (China)."
+    ],
+    [
+      "2020",
+      "Insurance",
+      "Co-edited with Yuefei Zhang. Tsinghua University Press."
+    ]
+  ],
+  "awards": [
+    [
+      "2025",
+      "First Prize · Henan Higher Education Outstanding Research Achievement Award",
+      "Humanities and Social Sciences, 2024 award cycle. For the monograph on complex networks and nonlinear dynamics."
+    ],
+    [
+      "2025",
+      "Special Prize · Jiaozuo Outstanding Achievement Award in Social Sciences",
+      "2024 award cycle. For the same research monograph."
+    ],
+    [
+      "2020",
+      "Third Prize · China Institute of Navigation Science and Technology Award",
+      "For research on dynamic risk assessment in ship navigation using network big data. Certificate issued in January 2021."
+    ]
+  ],
+  "courses": [
+    [
+      "2025–2026",
+      "Big Data Technology and Applications",
+      "Henan Polytechnic University"
+    ],
+    [
+      "2025–2026",
+      "Government Budgeting and Performance Management",
+      "Henan Polytechnic University"
+    ],
+    [
+      "2025–2026",
+      "Topics in Regional Finance and Development",
+      "Henan Polytechnic University"
+    ],
+    [
+      "2017–2019",
+      "Social Insurance",
+      "Zhejiang University of Finance and Economics"
+    ],
+    [
+      "Summer 2015",
+      "Introduction to Differential Equations (MATH 306)",
+      "University at Buffalo, SUNY"
+    ]
+  ],
+  "refereeing": [
+    "China Economic Review",
+    "International Review of Financial Analysis",
+    "Finance Research Letters",
+    "Journal of Economic Dynamics and Control",
+    "International Review of Economics and Finance",
+    "Chaos, Solitons & Fractals",
+    "Information Sciences",
+    "Statistics in Medicine",
+    "Scientific Reports"
+  ],
+  "updated": "November 2026"
+}
