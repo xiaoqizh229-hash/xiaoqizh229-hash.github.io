@@ -65,6 +65,26 @@
       "private": true
     },
     {
+      "repo": "intelligent-analyst",
+      "title": "Intelligent Analyst",
+      "category": "finance",
+      "kind": "AI-assisted market research",
+      "icon": "agents",
+      "description": "An asset-configurable multi-agent research system connecting information discovery, mechanism analysis, forecasts, outcome review, and reusable experience.",
+      "features": [
+        "Cold start with user-defined assets and prediction windows",
+        "Independent planning, analysis, challenge, and review",
+        "Cross-market and multi-timescale reasoning with curated memory feedback"
+      ],
+      "tags": [
+        "Multi-agent research",
+        "Financial analysis",
+        "Learning workflows"
+      ],
+      "url": "https://github.com/xiaoqizh229-hash/intelligent-analyst",
+      "private": true
+    },
+    {
       "repo": "coherent-manuscript-writing-skill",
       "title": "Coherent Manuscript Writing",
       "category": "ai",
@@ -536,5 +556,5 @@
     "Statistics in Medicine",
     "Scientific Reports"
   ],
-  "updated": "November 2026"
+  "updated": "December 2026"
 }
